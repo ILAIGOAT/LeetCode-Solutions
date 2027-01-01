@@ -4,7 +4,7 @@ public:
         //instead of simply making return (factorial(m+n-2) / (factorial(n-1)*factorial(m-1))); which is the number of combinations.
         //theres a way to not overflow the int and not go over the runtime making the proccess more efficent.
         
-        if(m == 1) //triv cases (either only right or down)
+        if(m == 1 || n == 1) //triv cases (either only right or down)
             return 1;
         
         int N = m + n - 2; //on a MxN matrix the you gotta go n-1 moves down and m-1 moves right.
